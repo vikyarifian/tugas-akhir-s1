@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Perjalanan Tugas Akhir - Viky Arifiansyah</title>
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="css/proposal.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">Final Project Odyssey</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#documents">Dokumen</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                    <li><a href="#stats">Statistik</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Perjalanan Tugas Akhir</h1>
+                <p>Sistem Informasi Task Management dengan Integrasi Perhitungan KPI untuk Mendukung Evaluasi Kinerja Karyawan</p>
+                <div class="hero-buttons">
+                    <a href="#documents" class="btn btn-primary">Lihat Dokumen</a>
+                    <a href="#timeline" class="btn btn-secondary">Timeline Progres</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="documents" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Dokumen Tugas Akhir</h2>
+                    <p class="section-subtitle">Akses cepat ke presentasi dan proposal penelitian</p>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-icon">📊</div>
+                        <h3>Presentasi Proposal</h3>
+                        <p>Slide presentasi lengkap untuk sidang proposal tugas akhir dengan visualisasi yang menarik</p>
+                        <button onclick="openPresentation()" class="btn btn-primary">Buka Presentasi</button>
+                    </div>
+                    <div class="doc-card">
+                        <div class="doc-icon">📄</div>
+                        <h3>Proposal Tugas Akhir</h3>
+                        <p>Dokumen proposal penelitian lengkap meliputi latar belakang, metodologi, dan rencana implementasi</p>
+                        <button onclick="openProposal()" class="btn btn-primary">Lihat Proposal</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Timeline Perjalanan <span class="coming-soon">Coming Soon</span></h2>
+                    <p class="section-subtitle">Dokumentasi proses pembuatan tugas akhir dari awal hingga wisuda</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">7 November 2025</div>
+                            <h3 class="timeline-title">📝 Penyusunan Proposal</h3>
+                            <p class="timeline-desc">Merancang proposal penelitian, identifikasi masalah, dan penentuan metodologi yang akan digunakan.</p>
+                            <span class="timeline-status status-completed">Selesai</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">November 2025</div>
+                            <h3 class="timeline-title">🎯 Sidang Proposal</h3>
+                            <p class="timeline-desc">Presentasi proposal di hadapan dosen pembimbing untuk mendapatkan approval.</p>
+                            <span class="timeline-status status-upcoming">Akan Datang</span>
+                        </div>
+                    </div>
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📖</div>
+                        <div class="empty-state-text">Timeline lengkap akan diisi seiring berjalannya proses pengerjaan tugas akhir.<br>Pantau terus untuk update terbaru!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Statistik Progres</h2>
+                    <p class="section-subtitle">Ringkasan perjalanan tugas akhir dalam angka</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card"><div class="stat-number">1</div><div class="stat-label">Tahap Selesai</div></div>
+                    <div class="stat-card"><div class="stat-number">0%</div><div class="stat-label">Implementasi</div></div>
+                    <div class="stat-card"><div class="stat-number">∞</div><div class="stat-label">Semangat</div></div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <h3>Viky Arifiansyah</h3>
+                <p>240101020104 - Program Studi PJJ Sistem Informasi</p>
+                <p>Universitas Siber Asia</p>
+                <div class="social-links">
+                    <a href="mailto:vikyarifiansyah@gmail.com" title="Email" target="_blank" >✉️</a>
+                    <a href="https://github.com/vikyarifian" title="GitHub" target="_blank" >💻</a>
+                    <!-- <a href="#" title="LinkedIn">💼</a> -->
+                </div>
+                <p style="margin-top: 30px; opacity: 0.7; font-size: 0.9rem;">© 2025 Viky Arifiansyah. Perjalanan menuju wisuda dimulai dari sini.</p>
+            </div>
+        </footer>
+
+        <div id="presentationModal" class="modal">
+            <div class="modal-content presentation-modal">
+                <div class="modal-header">
+                    <h3 class="modal-title">📊 Presentasi Proposal Tugas Akhir</h3>
+                    <button class="close-modal" onclick="closePresentation()">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="presentation-container">
+                        <div class="slide-wrapper">
+                            <div class="slide active" data-slide="1">
+                                <h1 class="slide-title">PROPOSAL TUGAS AKHIR</h1>
+                                <h2 class="slide-subtitle">Implementasi Sistem Informasi Task Management dengan Integrasi Perhitungan KPI untuk Mendukung Evaluasi Kinerja Karyawan</h2>
+                                <div class="slide-divider"></div>
+                                <p class="slide-author">Viky Arifiansyah<br>240101020104</p>
+                                <p class="slide-footer">Program Studi PJJ Sistem Informasi<br>Universitas Siber Asia<br>November 2025</p>
+                            </div>
+                            <div class="slide" data-slide="2">
+                                <h2 class="slide-heading">📋 Latar Belakang</h2>
+                                <div class="slide-content">
+                                    <div class="problem-box">
+                                        <h3>⚠️ Permasalahan Utama:</h3>
+                                        <ul>
+                                            <li>Tugas terlambat karena tidak terpantau dengan baik</li>
+                                            <li>Beban kerja tidak merata antar karyawan</li>
+                                            <li>Penilaian kinerja yang bersifat subjektif</li>
+                                            <li>Laporan manual dan komunikasi yang tercecer</li>
+                                        </ul>
+                                    </div>
+                                    <div class="solution-box">
+                                        <h3>💡 Solusi yang Diusulkan:</h3>
+                                        <p>Sistem informasi yang mengintegrasikan manajemen tugas dengan perhitungan KPI untuk evaluasi kinerja yang objektif dan terukur</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slide" data-slide="3">
+                                <h2 class="slide-heading">🎯 Rumusan Masalah</h2>
+                                <div class="slide-content">
+                                    <div class="numbered-list">
+                                        <div class="list-item">
+                                            <span class="number">1</span>
+                                            <p>Bagaimana merancang sistem informasi yang dapat mengelola dan memantau tugas karyawan secara real-time?</p>
+                                        </div>
+                                        <div class="list-item">
+                                            <span class="number">2</span>
+                                            <p>Bagaimana mengintegrasikan data aktivitas kerja ke dalam perhitungan KPI untuk penilaian yang objektif?</p>
+                                        </div>
+                                        <div class="list-item">
+                                            <span class="number">3</span>
+                                            <p>Bagaimana implementasi sistem dapat membantu manajemen dalam pengambilan keputusan berbasis data?</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slide" data-slide="4">
+                                <h2 class="slide-heading">🎯 Tujuan Penelitian</h2>
+                                <div class="slide-content objectives">
+                                    <div class="objective-card">
+                                        <div class="obj-icon">🖥️</div>
+                                        <p>Mengembangkan sistem informasi berbasis web untuk manajemen tugas terstruktur</p>
+                                    </div>
+                                    <div class="objective-card">
+                                        <div class="obj-icon">📊</div>
+                                        <p>Mengintegrasikan task management dengan perhitungan KPI</p>
+                                    </div>
+                                    <div class="objective-card">
+                                        <div class="obj-icon">📈</div>
+                                        <p>Memberikan alat monitoring produktivitas untuk manajemen</p>
+                                    </div>
+                                    <div class="objective-card">
+                                        <div class="obj-icon">✅</div>
+                                        <p>Mendorong budaya kerja berbasis data dan akuntabilitas</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slide" data-slide="5">
+                                <h2 class="slide-heading">🔧 Metodologi Penelitian</h2>
+                                <div class="slide-content">
+                                    <div class="methodology-box">
+                                        <h3>Software Development Life Cycle (SDLC)</h3>
+                                        <p class="method-subtitle">Pendekatan: Rapid Application Development (RAD)</p>
+                                        <div class="method-steps">
+                                            <div class="step">
+                                                <div class="step-num">1</div>
+                                                <div class="step-content"><strong>Analisis Kebutuhan</strong><p>Identifikasi proses bisnis dan kebutuhan pengguna</p></div>
+                                            </div>
+                                            <div class="step">
+                                                <div class="step-num">2</div>
+                                                <div class="step-content"><strong>Perancangan Sistem</strong><p>Desain database, alur proses, dan UI</p></div>
+                                            </div>
+                                            <div class="step">
+                                                <div class="step-num">3</div>
+                                                <div class="step-content"><strong>Implementasi</strong><p>Go, PostgreSQL, HTMX, Alpine.js, Tailwind CSS</p></div>
+                                            </div>
+                                            <div class="step">
+                                                <div class="step-num">4</div>
+                                                <div class="step-content"><strong>Integrasi KPI</strong><p>Menghubungkan data aktivitas dengan evaluasi</p></div>
+                                            </div>
+                                            <div class="step">
+                                                <div class="step-num">5</div>
+                                                <div class="step-content"><strong>Pengujian & Evaluasi</strong><p>Testing fungsionalitas dan efektivitas sistem</p></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slide" data-slide="6">
+                                <h2 class="slide-heading">💼 Manfaat Penelitian</h2>
+                                <div class="slide-content benefits">
+                                    <div class="benefit-section">
+                                        <h3>🏢 Bagi Organisasi</h3>
+                                        <ul>
+                                            <li>Pemantauan kinerja otomatis dan transparan</li>
+                                            <li>Mengurangi bias dalam penilaian</li>
+                                            <li>Distribusi tugas yang lebih adil</li>
+                                        </ul>
+                                    </div>
+                                    <div class="benefit-section">
+                                        <h3>👥 Bagi Karyawan</h3>
+                                        <ul>
+                                            <li>Kejelasan target dan tanggung jawab</li>
+                                            <li>Penilaian objektif berdasarkan kontribusi</li>
+                                            <li>Umpan balik kinerja secara langsung</li>
+                                        </ul>
+                                    </div>
+                                    <div class="benefit-section">
+                                        <h3>🎓 Bagi Akademisi</h3>
+                                        <ul>
+                                            <li>Bukti penerapan sistem informasi</li>
+                                            <li>Kontribusi penelitian terapan</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="slide" data-slide="7">
+                                <h1 class="slide-title">Terima Kasih</h1>
+                                <div class="slide-divider"></div>
+                                <p class="slide-contact">Viky Arifiansyah<br>240101020104<br>Program Studi PJJ Sistem Informasi<br>Universitas Siber Asia</p>
+                            </div>
+                        </div>
+                        <div class="slide-controls">
+                            <button onclick="previousSlide()" class="nav-btn" id="prevBtn">← Sebelumnya</button>
+                            <span class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">7</span></span>
+                            <button onclick="nextSlide()" class="nav-btn" id="nextBtn">Selanjutnya →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="proposalModal" class="modal">
+            <div class="modal-content pdf-modal">
+                <div class="modal-header">
+                    <h3 class="modal-title">📄 Dokumen Proposal Tugas Akhir</h3>
+                    <button class="close-modal" onclick="closeProposal()">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="pdf-viewer-container">
+                        
+                        <div class="pdf-content" id="pdfContent">
+                            <iframe src="PROPOSAL_TUGAS_AKHIR.pdf" width="800" height="600"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let currentSlideIndex = 1;
+            const totalSlidesCount = 7;
+            let currentZoom = 100;
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({behavior: 'smooth', block: 'start'});
+                    }
+                });
+            });
+
+            function openPresentation() {
+                const modal = document.getElementById('presentationModal');
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                currentSlideIndex = 1;
+                showSlide(1);
+            }
+
+            function closePresentation() {
+                const modal = document.getElementById('presentationModal');
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+
+            function showSlide(n) {
+                const slides = document.querySelectorAll('.slide');
+                const prevBtn = document.getElementById('prevBtn');
+                const nextBtn = document.getElementById('nextBtn');
+                
+                if (n > totalSlidesCount) currentSlideIndex = totalSlidesCount;
+                if (n < 1) currentSlideIndex = 1;
+                
+                slides.forEach(slide => slide.classList.remove('active'));
+                slides[currentSlideIndex - 1].classList.add('active');
+                
+                document.getElementById('currentSlide').textContent = currentSlideIndex;
+                
+                prevBtn.disabled = currentSlideIndex === 1;
+                nextBtn.disabled = currentSlideIndex === totalSlidesCount;
+            }
+
+            function nextSlide() {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+
+            function previousSlide() {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+
+            document.addEventListener('keydown', function(e) {
+                const modal = document.getElementById('presentationModal');
+                if (modal.classList.contains('active')) {
+                    if (e.key === 'ArrowRight') nextSlide();
+                    if (e.key === 'ArrowLeft') previousSlide();
+                }
+            });
+
+            function openProposal() {
+                const modal = document.getElementById('proposalModal');
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                currentZoom = 100;
+                updateZoom();
+            }
+
+            function closeProposal() {
+                const modal = document.getElementById('proposalModal');
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+
+            function zoomIn() {
+                if (currentZoom < 200) {
+                    currentZoom += 10;
+                    updateZoom();
+                }
+            }
+
+            function zoomOut() {
+                if (currentZoom > 50) {
+                    currentZoom -= 10;
+                    updateZoom();
+                }
+            }
+
+            function resetZoom() {
+                currentZoom = 100;
+                updateZoom();
+            }
+
+            function updateZoom() {
+                const pdfContent = document.getElementById('pdfContent');
+                pdfContent.style.transform = `scale(${currentZoom / 100})`;
+                pdfContent.style.transformOrigin = 'top center';
+                document.getElementById('zoomLevel').textContent = currentZoom + '%';
+            }
+
+            function downloadPDF() {
+                alert('Fitur download akan tersedia setelah file PDF di-upload ke server');
+            }
+
+            document.querySelectorAll('.modal').forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        this.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                    }
+                });
+            });
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    document.querySelectorAll('.modal').forEach(modal => {
+                        modal.classList.remove('active');
+                    });
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            const observerOptions = {threshold: 0.5};
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.8s ease-out both';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.stat-card, .doc-card, .timeline-item').forEach(el => {
+                observer.observe(el);
+            });
+        </script>
+    </body>
+</html>
